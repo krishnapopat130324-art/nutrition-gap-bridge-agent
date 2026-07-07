@@ -1,0 +1,29 @@
+{
+  "school": "Riverside Primary",
+  "location": "Rural Kenya",
+  "students": 240,
+  "budget": 100,
+  "available_foods": ["rice", "beans", "cabbage", "tomatoes", "sweet potatoes"],
+  "meal_data": {
+    "breakfast": ["porridge", "bread"],
+    "lunch": ["rice", "beans", "cabbage"],
+    "snack": ["fruit"]
+  },
+  "current_nutrition": {
+    "calories": 300,
+    "protein": 15,
+    "vitamin_a": 20,
+    "vitamin_c": 30,
+    "iron": 25,
+    "calcium": 10
+  },
+  "garden": {
+    "has_garden": false,
+    "space_available": "0.5 acres",
+    "current_crops": []
+  },
+  "staff": {
+    "cooks": 3,
+    "has_nutrition_training": false
+  }
+}
